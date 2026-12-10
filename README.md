@@ -29,10 +29,7 @@ frontend (React + Vite, served by nginx)  --HTTP-->  backend (FastAPI)
    ```
    docker compose up --build
    ```
-3. Open http://localhost:3000 (frontend) — it talks to the backend at
-   http://localhost:8000.
-
-Backend-only health check: `curl http://localhost:8000/health`
+3. Open https://debug-agent-6.onrender.com/
 
 ## Project structure
 
