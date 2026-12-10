@@ -1,11 +1,5 @@
 # 🤖 AI Debugging Agent
 
-\<p align="center">   \<img src="images/ai-debugging-agent.png" alt="AI Debugging Agent" width="900"> \</p>
-
-\<p align="center">   \<b>An AI-powered debugging assistant that helps developers identify errors, understand their causes, and generate corrected code.\</b> \</p>
-
-\<p align="center">   \<a href="[https://debug-agent-6.onrender.com/](https://debug-agent-6.onrender.com/)">🚀 Live Demo\</a> |   \<a href="[https://github.com/Dharshinitrd/debug-agent](https://github.com/Dharshinitrd/debug-agent)">💻 GitHub Repository\</a> \</p>
-
 ---
 
 ## 📌 1. Project Overview
